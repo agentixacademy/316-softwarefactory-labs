@@ -2,7 +2,7 @@
 
 Lab materials for **Building an AI Software Factory** (School of DevOps & AI).
 
-- **Course site:** https://schoolofxops.github.io/316-softwarefactory-site/
+- **Course site:** https://agentixacademy.github.io/316-softwarefactory-site/
 - Follow the setup pages on the site first. They install the tools and end with the probe in this repository.
 
 ## Layout
@@ -17,7 +17,7 @@ Keep two clones side by side in one folder:
 
 ```bash
 mkdir -p ~/factory && cd ~/factory
-git clone https://github.com/SchoolofXOps/316-softwarefactory-labs.git
+git clone https://github.com/agentixacademy/316-softwarefactory-labs.git
 bash 316-softwarefactory-labs/labs/tools/probe.sh
 ```
 
